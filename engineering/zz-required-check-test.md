@@ -1,1 +1,6 @@
-這個檔案沒有 frontmatter，用來驗證必過檢查會擋合併（repo-baseline#22），驗完即刪。
+---
+name: required-check-test
+description: 驗證必過檢查用的暫時檔案（repo-baseline#22）
+---
+
+這個檔案有 frontmatter，驗完即刪。
