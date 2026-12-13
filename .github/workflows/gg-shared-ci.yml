@@ -8,7 +8,6 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 permissions:
-  checks: read # ci / ci waits for this repo's own required checks (GG_PROJECT_CHECKS)
   contents: read
   pull-requests: read
 jobs:
