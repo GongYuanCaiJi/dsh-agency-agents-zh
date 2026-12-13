@@ -2,25 +2,6 @@ name: Lint Agent Files
 
 on:
   pull_request:
-    paths:
-      - 'academic/**'
-      - 'design/**'
-      - 'engineering/**'
-      - 'finance/**'
-      - 'game-development/**'
-      - 'hr/**'
-      - 'legal/**'
-      - 'marketing/**'
-      - 'paid-media/**'
-      - 'product/**'
-      - 'project-management/**'
-      - 'sales/**'
-      - 'spatial-computing/**'
-      - 'specialized/**'
-      - 'strategy/**'
-      - 'supply-chain/**'
-      - 'support/**'
-      - 'testing/**'
 
 jobs:
   lint:
